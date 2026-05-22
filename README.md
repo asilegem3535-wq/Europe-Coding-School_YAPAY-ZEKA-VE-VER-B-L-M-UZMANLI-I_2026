@@ -1,4 +1,4 @@
-# Europe-Coding-School_YAPAY-ZEKA-VE-VER-B-L-M-UZMANLI-I_2026
+# Europe-Coding-School_YZ_VB_2026
 ECS 2026_1 YAPAY ZEKA VE VERİ BİLİMİ UZMANLIĞI
 
 İlk Proje: https://colab.research.google.com/drive/17buiEuSIB90_Ndp5QNgokew9-LAxP8_A?usp=sharing
