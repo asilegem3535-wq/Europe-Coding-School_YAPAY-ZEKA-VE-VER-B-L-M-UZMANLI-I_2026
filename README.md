@@ -6,3 +6,8 @@ ECS 2026_1 YAPAY ZEKA VE VERİ BİLİMİ UZMANLIĞI
 Ders 1 - Python Giriş: https://colab.research.google.com/drive/1wk0ucH5OuJ1NRxqNzyF_3y3zl25Btp2H?usp=sharing
 
 Ders 2
+
+
+Bitirme Projesi: https://colab.research.google.com/drive/1PcKHWBiHU53Qwk0NzJnNuPWX4FDnYBhN?usp=sharing
+
+
